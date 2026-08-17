@@ -1,0 +1,74 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Weights and Checkpoints (Store on Zenodo / Hugging Face)
+model_weights/
+model_weights_*/
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# Climate Data & Large NetCDF files (download via CDS / AEMET)
+data/
+data_canarias/
+data_iberia/
+*.nc
+*.nc4
+*.grib
+*.grb
+
+# Evaluation result arrays
+results/*.npz
+results/*.nc
+results/benchmarks/*.nc
+results/benchmarks/*.npz
+results/samples_*/*.npz
+
+# Weights & Biases
+wandb/
+*.wandb
+
+# IDE & Editor settings
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
