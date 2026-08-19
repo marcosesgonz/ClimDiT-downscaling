@@ -41,7 +41,7 @@ Models assessed:
 ## 🚀 Key Methodological Features
 
 - **100-Step Sampling**: Stable, high-fidelity DDPM sampling in 100 steps (compared to 1,000 steps) with near-identical spatial and probabilistic accuracy.
-- **Composite Validation Score (CS)**: Checkpoint selection strategy combining spatial RMSE with extreme percentile biases ($p_{98}$ for $T_{\max}$, $p_{02}$ for $T_{\min}$, and $p_{99}$ for precipitation), preventing over-smoothing during training.
+- **Composite Validation Score (CS)**: A checkpoint selection strategy combining spatial RMSE with extreme percentile errors to prevent degradation at the tails during training.
 - **Rectified Flow (ClimDiT-RF) variant**: Straight velocity trajectory modeling with deterministic Euler and stochastic curved samplers.
 
 ---
